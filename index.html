@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProSolutions Equipment & Stock Request | Herc Rentals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Built-in Intranet / Offline Fallback Styles (used automatically if external Tailwind CDN is blocked) */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background: #f4f4f5; color: #18181b; line-height: 1.5; }
+    .hidden { display: none !important; }
+    .bg-herc-charcoal { background-color: #1a1a1a; }
+    .bg-herc-gold { background-color: #ffcc00; }
+    .text-herc-charcoal { color: #1a1a1a; }
+    .text-herc-gold { color: #ffcc00; }
+    .border-herc-gold { border-color: #ffcc00; }
+    .border-herc-charcoal { border-color: #1a1a1a; }
+    .bg-white { background-color: #ffffff; }
+    .bg-zinc-50, .bg-zinc-50\/60, .bg-zinc-50\/70, .bg-zinc-50\/80 { background-color: #fafafa; }
+    .bg-zinc-100 { background-color: #f4f4f5; }
+    .bg-zinc-800\/90 { background-color: #27272a; }
+    .bg-amber-50, .bg-amber-50\/70 { background-color: #fffbeb; }
+    .bg-amber-100 { background-color: #fef3c7; }
+    .bg-emerald-50 { background-color: #ecfdf5; }
+    .bg-emerald-100 { background-color: #d1fae5; }
+    .bg-red-50 { background-color: #fef2f2; }
+    .text-white { color: #ffffff; }
+    .text-zinc-900 { color: #18181b; }
+    .text-zinc-800 { color: #27272a; }
+    .text-zinc-700 { color: #3f3f46; }
+    .text-zinc-600 { color: #52525b; }
+    .text-zinc-500 { color: #71717a; }
+    .text-zinc-400 { color: #a1a1aa; }
+    .text-zinc-300 { color: #d4d4d8; }
+    .text-amber-600 { color: #d97706; }
+    .text-amber-700 { color: #b45309; }
+    .text-amber-800 { color: #92400e; }
+    .text-amber-900 { color: #78350f; }
+    .text-emerald-700 { color: #047857; }
+    .text-emerald-900 { color: #064e3b; }
+    .text-red-600 { color: #dc2626; }
+    .text-red-700 { color: #b91c1c; }
+    .text-red-800 { color: #991b1b; }
+    .text-red-900 { color: #7f1d1d; }
+    .border { border-width: 1px; border-style: solid; }
+    .border-2 { border-width: 2px; border-style: solid; }
+    .border-b { border-bottom-width: 1px; border-bottom-style: solid; }
+    .border-b-4 { border-bottom-width: 4px; border-bottom-style: solid; }
+    .border-zinc-100 { border-color: #f4f4f5; }
+    .border-zinc-200, .border-zinc-200\/90 { border-color: #e4e4e7; }
+    .border-zinc-300 { border-color: #d4d4d8; }
+    .border-zinc-700 { border-color: #3f3f46; }
+    .border-amber-200 { border-color: #fde68a; }
+    .border-amber-300 { border-color: #fcd34d; }
+    .border-emerald-300 { border-color: #6ee7b7; }
+    .border-emerald-500 { border-color: #10b981; }
+    .border-red-600 { border-color: #dc2626 !important; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .rounded-full { border-radius: 9999px; }
+    .max-w-4xl { max-width: 56rem; }
+    .w-full { width: 100%; }
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .p-3 { padding: 0.75rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .px-7 { padding-left: 1.75rem; padding-right: 1.75rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .py-3\.5 { padding-top: 0.875rem; padding-bottom: 0.875rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    .pb-3 { padding-bottom: 0.75rem; }
+    .pb-3\.5 { padding-bottom: 0.875rem; }
+    .mb-1 { margin-bottom: 0.25rem; }
+    .mb-1\.5 { margin-bottom: 0.375rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .mb-3 { margin-bottom: 0.75rem; }
+    .mb-3\.5 { margin-bottom: 0.875rem; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-6 { margin-bottom: 1.5rem; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-1\.5 { margin-top: 0.375rem; }
+    .mt-3 { margin-top: 0.75rem; }
+    .mt-8 { margin-top: 2rem; }
+    .space-y-3 > * + * { margin-top: 0.75rem; }
+    .space-y-4 > * + * { margin-top: 1rem; }
+    .space-y-5 > * + * { margin-top: 1.25rem; }
+    .space-y-6 > * + * { margin-top: 1.5rem; }
+    .flex { display: flex; }
+    .inline-flex { display: inline-flex; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    @media (min-width: 640px) {
+      .sm\:flex-row { flex-direction: row; }
+      .sm\:items-center { align-items: center; }
+      .sm\:justify-between { justify-content: space-between; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sm\:col-span-2 { grid-column: span 2 / span 2; }
+    }
+    @media (min-width: 768px) {
+      .md\:grid { display: grid; }
+      .md\:hidden { display: none; }
+      .md\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .md\:col-span-1 { grid-column: span 1 / span 1; }
+      .md\:col-span-2 { grid-column: span 2 / span 2; }
+      .md\:col-span-3 { grid-column: span 3 / span 3; }
+      .md\:col-span-4 { grid-column: span 4 / span 4; }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .text-xs { font-size: 0.75rem; }
+    .text-sm { font-size: 0.875rem; }
+    .text-base { font-size: 1rem; }
+    .text-lg { font-size: 1.125rem; }
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .font-extrabold { font-weight: 800; }
+    .uppercase { text-transform: uppercase; }
+    .tracking-wider { letter-spacing: 0.05em; }
+    .tracking-widest { letter-spacing: 0.1em; }
+    .text-left { text-align: left; }
+    .text-right { text-align: right; }
+    .text-center { text-align: center; }
+    .block { display: block; }
+    .w-4 { width: 1rem; }
+    .h-4 { height: 1rem; }
+    .w-5 { width: 1.25rem; }
+    .h-5 { height: 1.25rem; }
+    .w-9 { width: 2.25rem; }
+    .h-9 { height: 2.25rem; }
+    .w-10 { width: 2.5rem; }
+    .h-10 { height: 2.5rem; }
+    .shrink-0 { flex-shrink: 0; }
+    .cursor-pointer { cursor: pointer; }
+    .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05); }
+    .shadow-md { box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+    .fixed { position: fixed; }
+    .bottom-5 { bottom: 1.25rem; }
+    .right-5 { right: 1.25rem; }
+    .z-50 { z-index: 50; }
+    input[type="text"], input[type="tel"], input[type="number"], input[type="date"], select, textarea { font-family: inherit; }
+  </style>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              herc: {
+                gold: '#FFCC00',
+                goldDark: '#E6B800',
+                charcoal: '#1A1A1A',
+                slate: '#2A2D34',
+              }
+            }
+          }
+        }
+      };
+    }
+  </script>
+</head>
+<body class="bg-zinc-100 text-zinc-900 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- Top Header Banner -->
+  <header class="bg-herc-charcoal text-white border-b-4 border-herc-gold shadow-md">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-herc-gold text-herc-charcoal font-extrabold text-lg flex items-center justify-center shadow-sm shrink-0">
+          HR
+        </div>
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-herc-gold">ProSolutions Dispatch</span>
+          <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-white leading-tight">
+            Equipment &amp; Stock Request
+          </h1>
+        </div>
+      </div>
+      <div class="bg-zinc-800/90 border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-zinc-300">
+        <span class="text-zinc-400">Dispatch To: </span>
+        <span id="headerRecipientDisplay" class="font-semibold text-herc-gold">Select Distribution Center(s)</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Form Container -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- Validation Alert Banner -->
+    <div id="validationAlert" class="hidden mb-6 rounded-2xl bg-red-50 border-2 border-red-600 p-4 text-red-900 shadow-sm" role="alert">
+      <div class="flex items-start gap-3">
+        <svg class="w-5 h-5 text-red-600 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+        </svg>
+        <div>
+          <h3 class="font-bold text-sm text-red-800">Please complete the highlighted fields:</h3>
+          <ul id="validationList" class="mt-1 text-xs text-red-700 list-disc list-inside space-y-0.5"></ul>
+        </div>
+      </div>
+    </div>
+
+    <form id="proSolutionsForm" novalidate class="space-y-6">
+
+      <!-- STEP 1: One-Click Request Mode Selector -->
+      <section class="bg-white rounded-2xl shadow-sm border border-zinc-200/90 p-5 sm:p-6">
+        <div class="flex items-center justify-between mb-3.5">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 1</span>
+            <h2 class="text-base sm:text-lg font-bold text-zinc-900">Type of Request <span class="text-red-600">*</span></h2>
+          </div>
+          <span class="text-xs text-zinc-400"><span class="text-red-600 font-bold">*</span> Required</span>
+        </div>
+
+        <input type="hidden" id="orderStatus" name="orderStatus" value="" />
+        <div id="modeSelectorGroup" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-xl">
+          <button type="button" data-status="Quote (Not Yet Confirmed)"
+            class="mode-card text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3.5 transition cursor-pointer">
+            <span class="block text-sm font-extrabold text-zinc-900">Quote (Not Yet Confirmed)</span>
+            <span class="block text-[11px] text-zinc-500 mt-0.5">Checking availability for open quote</span>
+          </button>
+          <button type="button" data-status="Confirmed Reservation"
+            class="mode-card text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3.5 transition cursor-pointer">
+            <span class="block text-sm font-extrabold text-zinc-900">Confirmed Reservation</span>
+            <span class="block text-[11px] text-zinc-500 mt-0.5">Sourcing gear before putting on contract</span>
+          </button>
+          <button type="button" data-status="For Open Rental Agreement"
+            class="mode-card text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3.5 transition cursor-pointer">
+            <span class="block text-sm font-extrabold text-zinc-900">For Open Rental Agreement</span>
+            <span class="block text-[11px] text-zinc-500 mt-0.5">Add-on, replacement, or swap on active contract</span>
+          </button>
+          <button type="button" data-status="Stock Request (Branch Inventory)"
+            class="mode-card text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3.5 transition cursor-pointer">
+            <span class="block text-sm font-extrabold text-zinc-900">Stock Request</span>
+            <span class="block text-[11px] text-zinc-500 mt-0.5">Replenish yard or prep for upcoming rentals</span>
+          </button>
+        </div>
+        <p class="error-msg hidden text-xs text-red-600 font-medium mt-1.5">Select the type of request above.</p>
+      </section>
+
+      <!-- STEP 2: Requesting Branch & Regional Dispatch Routing -->
+      <section class="bg-white rounded-2xl shadow-sm border border-zinc-200/90 p-5 sm:p-6 space-y-5">
+        <div class="border-b border-zinc-100 pb-3">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 2</span>
+          <h2 class="text-base sm:text-lg font-bold text-zinc-900">Branch &amp; Dispatch Routing</h2>
+        </div>
+
+        <!-- Requestor & Branch Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label for="branchNumber" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Requesting Branch # <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="branchNumber" name="branchNumber" maxlength="6" placeholder="e.g., 9249" required
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-semibold text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter your requesting branch number.</p>
+          </div>
+
+          <div>
+            <label for="requestorName" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Requestor Full Name <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="requestorName" name="requestorName" placeholder="First & Last Name" required
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter your full name.</p>
+          </div>
+
+          <div>
+            <label for="requestorContact" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Requestor's Phone / Email <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="requestorContact" name="requestorContact" placeholder="(903) 555-0194 / email" required
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter requestor's phone number or email.</p>
+          </div>
+        </div>
+
+        <!-- Regional Dispatch Multi-Select -->
+        <div>
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-1.5">
+            <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700">
+              Send Request To Distribution Center(s) (Select One or More) <span class="text-red-600">*</span>
+            </label>
+            <button type="button" id="selectAllRegionsBtn"
+              class="text-xs font-bold text-amber-700 hover:text-amber-900 underline underline-offset-2 cursor-pointer">
+              Select All Distribution Centers
+            </button>
+          </div>
+          <div id="recipientGroup" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 rounded-xl border border-zinc-200 bg-zinc-50/70 p-3 transition">
+            <label class="flex items-start gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2.5 cursor-pointer hover:border-herc-charcoal transition select-none">
+              <input type="checkbox" name="recipientEmail" value="PSTDeast@hercrentals.com" data-label="East (Branch 9245 – Dallas, GA)"
+                class="recipient-checkbox mt-0.5 rounded border-zinc-300 text-amber-600 focus:ring-herc-gold" />
+              <span class="text-xs sm:text-sm font-semibold text-zinc-900 leading-snug">
+                East — Branch 9245 (Dallas, GA)
+                <span class="block text-xs font-normal text-zinc-500">PSTDeast@hercrentals.com</span>
+              </span>
+            </label>
+            <label class="flex items-start gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2.5 cursor-pointer hover:border-herc-charcoal transition select-none">
+              <input type="checkbox" name="recipientEmail" value="PSTDwest@hercrentals.com" data-label="West (Branch 9764 – Galt, CA)"
+                class="recipient-checkbox mt-0.5 rounded border-zinc-300 text-amber-600 focus:ring-herc-gold" />
+              <span class="text-xs sm:text-sm font-semibold text-zinc-900 leading-snug">
+                West — Branch 9764 (Galt, CA)
+                <span class="block text-xs font-normal text-zinc-500">PSTDwest@hercrentals.com</span>
+              </span>
+            </label>
+            <label class="flex items-start gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2.5 cursor-pointer hover:border-herc-charcoal transition select-none">
+              <input type="checkbox" name="recipientEmail" value="PSTDcentral@hercrentals.com" data-label="Central (Branch 9249 – Kilgore, TX)"
+                class="recipient-checkbox mt-0.5 rounded border-zinc-300 text-amber-600 focus:ring-herc-gold" />
+              <span class="text-xs sm:text-sm font-semibold text-zinc-900 leading-snug">
+                Central — Branch 9249 (Kilgore, TX)
+                <span class="block text-xs font-normal text-zinc-500">PSTDcentral@hercrentals.com</span>
+              </span>
+            </label>
+            <label class="flex items-start gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2.5 cursor-pointer hover:border-herc-charcoal transition select-none">
+              <input type="checkbox" name="recipientEmail" value="PSTDnortheast@hercrentals.com" data-label="Northeast (Branch 9574 – Baltimore, MD)"
+                class="recipient-checkbox mt-0.5 rounded border-zinc-300 text-amber-600 focus:ring-herc-gold" />
+              <span class="text-xs sm:text-sm font-semibold text-zinc-900 leading-snug">
+                Northeast — Branch 9574 (Baltimore, MD)
+                <span class="block text-xs font-normal text-zinc-500">PSTDnortheast@hercrentals.com</span>
+              </span>
+            </label>
+          </div>
+          <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Select at least one distribution center.</p>
+        </div>
+      </section>
+
+      <!-- STEP 3A: Customer, RentalMan & PO Info (Automatically hidden when Stock Request is selected) -->
+      <section id="customerPoSection" class="bg-white rounded-2xl shadow-sm border border-zinc-200/90 p-5 sm:p-6 space-y-4">
+        <div class="border-b border-zinc-100 pb-3">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 3</span>
+          <h2 class="text-base sm:text-lg font-bold text-zinc-900">Customer, RentalMan &amp; PO Information</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <!-- Customer Name / Customer Number -->
+          <div>
+            <label for="customerInfo" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Customer Name / Customer # <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="customerInfo" name="customerInfo" placeholder="e.g., Turner Construction / #104892"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter customer name or customer number.</p>
+          </div>
+
+          <!-- Reservation or Rental Agreement Number -->
+          <div>
+            <label for="rentalManRef" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Reservation / Rental Agreement # <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="rentalManRef" name="rentalManRef" placeholder="e.g., RES-884120 or RA-559102"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter reservation or rental agreement number.</p>
+          </div>
+
+          <!-- Confirmed PO Number -->
+          <div>
+            <label for="poNumber" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Confirmed PO Number <span id="poRequiredStar" class="text-red-600">*</span>
+            </label>
+            <input type="text" id="poNumber" name="poNumber" placeholder="e.g., PO-4509821"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter Confirmed PO # or choose a PO exception below.</p>
+          </div>
+        </div>
+
+        <!-- PO Exception Toggles -->
+        <div id="poOptionsWrapper" class="flex flex-wrap items-center gap-3 pt-1">
+          <label id="pendingPoWrapper" class="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-semibold text-zinc-700 cursor-pointer hover:border-zinc-400 select-none">
+            <input type="checkbox" id="pendingPoCheckbox" class="rounded border-zinc-300 text-amber-600 focus:ring-herc-gold" />
+            <span>Pending PO (Quote / Reservation)</span>
+          </label>
+          <label id="noPoRequiredWrapper" class="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-semibold text-zinc-700 cursor-pointer hover:border-zinc-400 select-none">
+            <input type="checkbox" id="noPoRequiredCheckbox" class="rounded border-zinc-300 text-amber-600 focus:ring-herc-gold" />
+            <span>No PO Required (Blanket / Account Terms)</span>
+          </label>
+        </div>
+
+        <!-- Conditional Pending PO Accountability Fields (Shown when Pending PO is checked on a Reservation) -->
+        <div id="pendingPoDetailsPanel" class="hidden rounded-xl bg-amber-50 border border-amber-300 p-4">
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-900">
+              Reservation Pending PO Details
+            </span>
+            <span class="text-[11px] font-semibold text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded">
+              Flagged [PENDING PO] — Hold Release Until PO Lands
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label for="pendingPoReason" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Why Is the PO Pending? <span class="text-red-600">*</span>
+              </label>
+              <select id="pendingPoReason" name="pendingPoReason"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition">
+                <option value="">-- Select Reason --</option>
+                <option value="Customer Procurement Processing">Customer Procurement Processing</option>
+                <option value="Blanket / Master PO Pending Release">Blanket / Master PO Pending Release</option>
+                <option value="Verbal / Email Approval from Customer PM">Verbal / Email Approval from Customer PM</option>
+                <option value="Emergency / After-Hours Mobilization">Emergency / After-Hours Mobilization</option>
+              </select>
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Select why the PO is pending.</p>
+            </div>
+            <div>
+              <label for="pendingPoApprover" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Approving Sales Rep / Manager <span class="text-red-600">*</span>
+              </label>
+              <input type="text" id="pendingPoApprover" name="pendingPoApprover" placeholder="e.g., J. Smith (Branch Manager)"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter approving sales rep or manager name.</p>
+            </div>
+            <div>
+              <label for="pendingPoDate" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Expected PO Date <span class="text-red-600">*</span>
+              </label>
+              <input type="date" id="pendingPoDate" name="pendingPoDate"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Select the expected PO date.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3 / 4: Equipment & Stock Needed -->
+      <section class="bg-white rounded-2xl shadow-sm border border-zinc-200/90 p-5 sm:p-6">
+        <div class="border-b border-zinc-100 pb-3.5 mb-4">
+          <span id="equipmentStepLabel" class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 4</span>
+          <h2 class="text-base sm:text-lg font-bold text-zinc-900">Equipment &amp; Stock Needed <span class="text-red-600">*</span></h2>
+          <p id="equipmentSubtext" class="text-xs text-zinc-500 mt-0.5">List each item, voltage/specs, and quantity needed.</p>
+        </div>
+
+        <!-- Column Headers (Desktop) -->
+        <div id="desktopLineHeader" class="hidden md:grid md:grid-cols-12 gap-3 text-[11px] font-bold uppercase tracking-wider text-zinc-500 px-1 mb-2">
+          <div class="col-span-4">Equipment / Stock Item *</div>
+          <div class="col-span-3">Voltage / Specs</div>
+          <div class="col-span-2">Cat / Class or Part #</div>
+          <div class="col-span-2">Req Qty *</div>
+          <div class="col-span-1 text-right">Action</div>
+        </div>
+
+        <!-- Dynamic Line Items Container -->
+        <div id="lineItemsContainer" class="space-y-3"></div>
+
+        <!-- Add Item Button Positioned Below the Equipment Rows -->
+        <div class="mt-3 pt-2 flex justify-start">
+          <button type="button" id="addLineBtn"
+            class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-herc-charcoal hover:bg-zinc-800 text-herc-gold text-xs font-bold tracking-wide transition shadow-sm cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+            </svg>
+            Add Another Item
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 4 (Stock Only): Stock Replenishment Justification & Branch On-Hand Count (Placed AFTER Equipment & Stock Needed) -->
+      <section id="stockJustificationSection" class="hidden bg-white rounded-2xl shadow-sm border-2 border-amber-300 p-5 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between flex-wrap gap-2 border-b border-zinc-100 pb-3">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 4 — Stock Replenishment</span>
+            <h2 class="text-base sm:text-lg font-bold text-zinc-900">Branch On-Hand Count &amp; Why Stock Is Needed <span class="text-red-600">*</span></h2>
+          </div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-900 bg-amber-100 border border-amber-300 px-2.5 py-0.5 rounded-full">
+            Required for Stock Requests
+          </span>
+        </div>
+
+        <!-- Dedicated Separate Input for Units / Pieces On-Hand at Branch -->
+        <div class="rounded-xl bg-amber-50/70 border border-amber-200 p-4">
+          <label for="branchOnHandUnits" class="block text-xs font-bold uppercase tracking-wider text-zinc-800 mb-1.5">
+            How Many Units / Pieces Are Currently On-Hand at Your Branch? <span class="text-red-600">*</span>
+          </label>
+          <input type="text" id="branchOnHandUnits" name="branchOnHandUnits"
+            placeholder="e.g., 0 units of 400A Distro Box, 4 pieces of 4/0 Camlock on yard"
+            class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-semibold text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+          <p class="text-[11px] font-semibold text-amber-900 mt-1.5">
+            * We will verify on RentalMan.
+          </p>
+          <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter how many units or pieces are currently on hand at your branch.</p>
+        </div>
+
+        <!-- Explanation of Why Stock Is Needed -->
+        <div>
+          <label for="stockNotes" class="block text-xs font-bold uppercase tracking-wider text-zinc-800 mb-1.5">
+            Explain Why Stock Is Needed &amp; Verified Yard Counts <span class="text-red-600">*</span>
+          </label>
+          <textarea id="stockNotes" name="stockNotes" rows="3"
+            placeholder="e.g., Upcoming turnaround demand; physically walked and counted yard bays..."
+            class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition"></textarea>
+          <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter why this stock is needed along with verified counts on your yard.</p>
+        </div>
+      </section>
+
+      <!-- STEP 5: Shipping Destination & Schedule -->
+      <section class="bg-white rounded-2xl shadow-sm border border-zinc-200/90 p-5 sm:p-6 space-y-5">
+        <div class="border-b border-zinc-100 pb-3">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 5</span>
+          <h2 class="text-base sm:text-lg font-bold text-zinc-900">Shipping Destination &amp; Schedule</h2>
+        </div>
+
+        <!-- Destination Pill Selector -->
+        <div>
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+            <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700">
+              Where Is It Being Shipped To? <span class="text-red-600">*</span>
+            </label>
+            <span id="stockBranchLockTag" class="hidden text-[11px] font-semibold text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded">
+              Locked to Requesting Branch (Stock Request)
+            </span>
+          </div>
+
+          <input type="hidden" id="shippingDestination" name="shippingDestination" value="" />
+          <div id="destinationPillGroup" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 rounded-xl">
+            <button type="button" data-dest="Ship to Requesting Branch"
+              class="dest-pill text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3 transition cursor-pointer">
+              <span class="block text-xs sm:text-sm font-extrabold text-zinc-900">Ship to Requesting Branch</span>
+              <span class="block text-[11px] text-zinc-500 mt-0.5">No extra address needed</span>
+            </button>
+            <button type="button" data-dest="Ship to Branch Location"
+              class="dest-pill text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3 transition cursor-pointer">
+              <span class="block text-xs sm:text-sm font-extrabold text-zinc-900">Ship to Other Branch</span>
+              <span class="block text-[11px] text-zinc-500 mt-0.5">Enter 4-digit branch code</span>
+            </button>
+            <button type="button" data-dest="Deliver Directly to Job Site"
+              class="dest-pill text-left rounded-xl border-2 border-zinc-200 bg-zinc-50/60 hover:border-zinc-400 p-3 transition cursor-pointer">
+              <span class="block text-xs sm:text-sm font-extrabold text-zinc-900">Deliver Direct to Job Site</span>
+              <span class="block text-[11px] text-zinc-500 mt-0.5">Requires address, contact &amp; hours</span>
+            </button>
+          </div>
+          <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Select where this equipment is being shipped.</p>
+        </div>
+
+        <!-- Schedule Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="targetDeliveryDate" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Needed By / Delivery Date <span class="text-red-600">*</span>
+            </label>
+            <input type="date" id="targetDeliveryDate" name="targetDeliveryDate" required
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Select the needed by / delivery date.</p>
+          </div>
+
+          <div id="startDateWrapper">
+            <label for="startDate" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Job / Rental Start Date <span class="text-red-600">*</span>
+            </label>
+            <input type="date" id="startDate" name="startDate"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Select the job or rental start date.</p>
+          </div>
+        </div>
+
+        <!-- Conditional Destination Details -->
+        <div id="requestingBranchNotice" class="hidden rounded-xl bg-emerald-50 border border-emerald-300 px-4 py-3 text-xs font-semibold text-emerald-900">
+          Shipping directly to Requesting Branch <span id="requestingBranchNoticeNumber" class="font-extrabold underline">(enter branch # in Step 2)</span> — no extra address or site contact needed.
+        </div>
+
+        <div id="branchDeliveryFields" class="hidden rounded-xl bg-zinc-50 border border-zinc-200 p-4">
+          <div class="max-w-xs">
+            <label for="receivingBranchCode" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Receiving Branch 4-Digit Code <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="receivingBranchCode" name="receivingBranchCode" maxlength="4" inputmode="numeric" placeholder="e.g., 9249"
+              class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-semibold text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+            <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter the 4-digit receiving branch code.</p>
+          </div>
+        </div>
+
+        <div id="siteDeliveryFields" class="hidden rounded-xl bg-amber-50/70 border-2 border-herc-gold p-4 space-y-4">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md bg-herc-charcoal text-herc-gold text-xs font-extrabold uppercase tracking-wider">
+              Job Site Delivery Details
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label for="deliveryAddress" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Delivery Street Address, City, State &amp; ZIP <span class="text-red-600">*</span>
+              </label>
+              <input type="text" id="deliveryAddress" name="deliveryAddress" placeholder="e.g., 4500 Industrial Pkwy, Longview, TX 75602"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter the job site street address.</p>
+            </div>
+            <div>
+              <label for="deliveryContactName" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Site Point of Contact <span class="text-red-600">*</span>
+              </label>
+              <input type="text" id="deliveryContactName" name="deliveryContactName" placeholder="On-site superintendent or receiver"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter site point of contact.</p>
+            </div>
+            <div>
+              <label for="deliveryContactPhone" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Site Contact Phone # <span class="text-red-600">*</span>
+              </label>
+              <input type="tel" id="deliveryContactPhone" name="deliveryContactPhone" placeholder="(903) 555-0148"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter site contact phone number.</p>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="deliveryHours" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+                Delivery Hours / Gate Access Window <span class="text-red-600">*</span>
+              </label>
+              <input type="text" id="deliveryHours" name="deliveryHours" placeholder="e.g., Mon–Fri 7:00 AM – 3:30 PM, Check in at Gate 2"
+                class="w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+              <p class="error-msg hidden text-xs text-red-600 font-medium mt-1">Enter delivery hours or gate window.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Freight & Additional Notes -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+          <div>
+            <label for="shippingNotes" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Freight / Unloading Notes
+            </label>
+            <input type="text" id="shippingNotes" name="shippingNotes" placeholder="e.g., Forklift on site, flatbed only, liftgate needed"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+          </div>
+          <div>
+            <label for="additionalNotes" class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1.5">
+              Additional Dispatch Notes
+            </label>
+            <input type="text" id="additionalNotes" name="additionalNotes" placeholder="Any extra instructions for ProSolutions dispatch"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none transition" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Submit & Clear Bar -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-1">
+        <button type="button" id="resetBtn"
+          class="px-5 py-3 rounded-xl border border-zinc-300 bg-white hover:bg-zinc-50 text-zinc-700 text-sm font-semibold transition cursor-pointer">
+          Clear Form
+        </button>
+
+        <button type="submit"
+          class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-herc-gold hover:bg-herc-goldDark text-herc-charcoal text-sm sm:text-base font-extrabold tracking-tight shadow-md hover:shadow-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+          </svg>
+          <span id="submitBtnLabel">Open Outlook &amp; Copy Request</span>
+        </button>
+      </div>
+    </form>
+
+    <!-- Generated Email Preview & One-Click Copy Panel -->
+    <section id="outputPanel" class="hidden mt-8 bg-white rounded-2xl shadow-md border-2 border-emerald-500 p-5 sm:p-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-zinc-100 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-base font-extrabold text-zinc-900">Message Copied &amp; Outlook Launched</h3>
+            <p class="text-xs text-zinc-600">Addressed to <strong id="selectedRecipientText"></strong> with your title &amp; message ready.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a id="openOutlookDesktopBtn" href="#"
+            class="px-3.5 py-2 rounded-xl bg-herc-gold hover:bg-herc-goldDark text-herc-charcoal text-xs font-extrabold transition cursor-pointer">
+            Open Outlook App
+          </a>
+          <a id="openOutlookWebBtn" href="#" target="_blank" rel="noopener noreferrer"
+            class="px-3.5 py-2 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-800 text-xs font-bold transition cursor-pointer">
+            Open Outlook Web
+          </a>
+          <button type="button" id="copySubjectBtn"
+            class="px-3.5 py-2 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-800 text-xs font-bold transition cursor-pointer">
+            Copy Title
+          </button>
+          <button type="button" id="copyBodyBtn"
+            class="px-3.5 py-2 rounded-xl bg-herc-charcoal hover:bg-zinc-800 text-herc-gold text-xs font-bold transition cursor-pointer">
+            Copy Message
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-500 mb-1">To</label>
+        <div id="previewTo" class="rounded-xl bg-zinc-50 border border-zinc-200 px-3.5 py-2 text-xs sm:text-sm font-semibold text-zinc-900"></div>
+      </div>
+
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Email Subject</label>
+        <div id="previewSubject" class="rounded-xl bg-zinc-50 border border-zinc-200 px-3.5 py-2 text-xs sm:text-sm font-semibold text-zinc-900 select-all"></div>
+      </div>
+
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Formatted Email Preview</label>
+        <div id="previewBodyRich" class="rounded-xl bg-white border border-zinc-200 p-4 text-xs sm:text-sm text-zinc-900 overflow-x-auto select-all"></div>
+      </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden rounded-xl bg-herc-charcoal text-white px-4 py-3 text-xs font-semibold shadow-lg border border-herc-gold"></div>
+  </main>
+
+  <footer class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-5 text-center text-xs text-zinc-500">
+    Herc Rentals ProSolutions • Internal Branch Equipment &amp; Stock Transfer Request Form
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById('proSolutionsForm');
+      const orderStatus = document.getElementById('orderStatus');
+      const modeSelectorGroup = document.getElementById('modeSelectorGroup');
+      const modeCards = Array.from(document.querySelectorAll('.mode-card'));
+
+      const recipientGroup = document.getElementById('recipientGroup');
+      const recipientCheckboxes = Array.from(document.querySelectorAll('.recipient-checkbox'));
+      const selectAllRegionsBtn = document.getElementById('selectAllRegionsBtn');
+      const headerRecipientDisplay = document.getElementById('headerRecipientDisplay');
+      const submitBtnLabel = document.getElementById('submitBtnLabel');
+
+      const customerPoSection = document.getElementById('customerPoSection');
+      const stockJustificationSection = document.getElementById('stockJustificationSection');
+      const branchOnHandUnits = document.getElementById('branchOnHandUnits');
+      const stockNotes = document.getElementById('stockNotes');
+      const equipmentStepLabel = document.getElementById('equipmentStepLabel');
+
+      const customerInfo = document.getElementById('customerInfo');
+      const rentalManRef = document.getElementById('rentalManRef');
+      const poNumber = document.getElementById('poNumber');
+      const poRequiredStar = document.getElementById('poRequiredStar');
+      const pendingPoCheckbox = document.getElementById('pendingPoCheckbox');
+      const noPoRequiredCheckbox = document.getElementById('noPoRequiredCheckbox');
+      const pendingPoWrapper = document.getElementById('pendingPoWrapper');
+      const pendingPoDetailsPanel = document.getElementById('pendingPoDetailsPanel');
+      const pendingPoReason = document.getElementById('pendingPoReason');
+      const pendingPoApprover = document.getElementById('pendingPoApprover');
+      const pendingPoDate = document.getElementById('pendingPoDate');
+
+      const branchNumber = document.getElementById('branchNumber');
+      const requestorName = document.getElementById('requestorName');
+      const requestorContact = document.getElementById('requestorContact');
+
+      const shippingDestination = document.getElementById('shippingDestination');
+      const destinationPillGroup = document.getElementById('destinationPillGroup');
+      const destPills = Array.from(document.querySelectorAll('.dest-pill'));
+      const stockBranchLockTag = document.getElementById('stockBranchLockTag');
+
+      const targetDeliveryDate = document.getElementById('targetDeliveryDate');
+      const startDateWrapper = document.getElementById('startDateWrapper');
+      const startDate = document.getElementById('startDate');
+
+      const requestingBranchNotice = document.getElementById('requestingBranchNotice');
+      const requestingBranchNoticeNumber = document.getElementById('requestingBranchNoticeNumber');
+      const branchDeliveryFields = document.getElementById('branchDeliveryFields');
+      const receivingBranchCode = document.getElementById('receivingBranchCode');
+      const siteDeliveryFields = document.getElementById('siteDeliveryFields');
+      const deliveryAddress = document.getElementById('deliveryAddress');
+      const deliveryContactName = document.getElementById('deliveryContactName');
+      const deliveryContactPhone = document.getElementById('deliveryContactPhone');
+      const deliveryHours = document.getElementById('deliveryHours');
+
+      const shippingNotes = document.getElementById('shippingNotes');
+      const additionalNotes = document.getElementById('additionalNotes');
+
+      const lineItemsContainer = document.getElementById('lineItemsContainer');
+      const desktopLineHeader = document.getElementById('desktopLineHeader');
+      const equipmentSubtext = document.getElementById('equipmentSubtext');
+      const addLineBtn = document.getElementById('addLineBtn');
+
+      const validationAlert = document.getElementById('validationAlert');
+      const validationList = document.getElementById('validationList');
+      const outputPanel = document.getElementById('outputPanel');
+      const selectedRecipientText = document.getElementById('selectedRecipientText');
+      const previewTo = document.getElementById('previewTo');
+      const previewSubject = document.getElementById('previewSubject');
+      const previewBodyRich = document.getElementById('previewBodyRich');
+      const openOutlookDesktopBtn = document.getElementById('openOutlookDesktopBtn');
+      const openOutlookWebBtn = document.getElementById('openOutlookWebBtn');
+      const copySubjectBtn = document.getElementById('copySubjectBtn');
+      const copyBodyBtn = document.getElementById('copyBodyBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const toast = document.getElementById('toast');
+
+      let lineCounter = 0;
+      let latestPlainEmailBody = '';
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(toast._timer);
+        toast._timer = setTimeout(() => toast.classList.add('hidden'), 2600);
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function setFieldError(el, hasError) {
+        if (!el) return;
+        const container = el.parentElement;
+        const msg = container ? container.querySelector('.error-msg') : null;
+        if (hasError) {
+          el.classList.remove('border-zinc-300', 'border-zinc-200');
+          el.classList.add('border-2', 'border-red-600');
+          if (msg) msg.classList.remove('hidden');
+        } else {
+          el.classList.remove('border-2', 'border-red-600');
+          if (el === recipientGroup) {
+            el.classList.add('border-zinc-200');
+          } else if (el !== modeSelectorGroup && el !== destinationPillGroup) {
+            el.classList.add('border-zinc-300');
+          }
+          if (msg) msg.classList.add('hidden');
+        }
+      }
+
+      // 1. One-Click Request Mode Selector
+      function selectRequestMode(statusValue) {
+        orderStatus.value = statusValue;
+        modeCards.forEach((card) => {
+          const isSelected = card.dataset.status === statusValue;
+          if (isSelected) {
+            card.classList.remove('border-zinc-200', 'bg-zinc-50/60');
+            card.classList.add('border-herc-charcoal', 'bg-amber-50', 'shadow-sm');
+          } else {
+            card.classList.remove('border-herc-charcoal', 'bg-amber-50', 'shadow-sm');
+            card.classList.add('border-zinc-200', 'bg-zinc-50/60');
+          }
+        });
+        setFieldError(modeSelectorGroup, false);
+        syncOrderStatusRules();
+      }
+
+      modeCards.forEach((card) => {
+        card.addEventListener('click', () => selectRequestMode(card.dataset.status));
+      });
+
+      // 2. Regional Dispatch Multi-Select
+      function getSelectedRecipients() {
+        return recipientCheckboxes.filter((cb) => cb.checked);
+      }
+
+      function syncRecipientDisplay() {
+        const selected = getSelectedRecipients();
+        const allChecked = selected.length === recipientCheckboxes.length;
+        selectAllRegionsBtn.textContent = allChecked ? 'Clear All Distribution Centers' : 'Select All Distribution Centers';
+
+        if (selected.length === 1) {
+          headerRecipientDisplay.textContent = selected[0].dataset.label;
+          submitBtnLabel.textContent = `Open Outlook & Copy (${selected[0].value})`;
+        } else if (selected.length > 1) {
+          headerRecipientDisplay.textContent = `${selected.length} Distribution Centers Selected`;
+          submitBtnLabel.textContent = `Open Outlook & Copy (${selected.length} Regions)`;
+        } else {
+          headerRecipientDisplay.textContent = 'Select Distribution Center(s)';
+          submitBtnLabel.textContent = 'Open Outlook & Copy Request';
+        }
+      }
+
+      selectAllRegionsBtn.addEventListener('click', () => {
+        const allChecked = getSelectedRecipients().length === recipientCheckboxes.length;
+        recipientCheckboxes.forEach((cb) => {
+          cb.checked = !allChecked;
+        });
+        syncRecipientDisplay();
+        if (!allChecked) setFieldError(recipientGroup, false);
+      });
+
+      // 3. Destination Pill Selector
+      function selectDestination(destValue) {
+        shippingDestination.value = destValue;
+        destPills.forEach((pill) => {
+          const isSelected = pill.dataset.dest === destValue;
+          if (isSelected) {
+            pill.classList.remove('border-zinc-200', 'bg-zinc-50/60');
+            pill.classList.add('border-herc-charcoal', 'bg-amber-50', 'shadow-sm');
+          } else {
+            pill.classList.remove('border-herc-charcoal', 'bg-amber-50', 'shadow-sm');
+            pill.classList.add('border-zinc-200', 'bg-zinc-50/60');
+          }
+        });
+        setFieldError(destinationPillGroup, false);
+        syncShippingDestination();
+      }
+
+      destPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          if (pill.disabled) return;
+          selectDestination(pill.dataset.dest);
+        });
+      });
+
+      // 4. Dynamic Equipment Line Items
+      function renderLineHeader() {
+        desktopLineHeader.innerHTML = `
+          <div class="col-span-4">Equipment / Stock Item *</div>
+          <div class="col-span-3">Voltage / Specs</div>
+          <div class="col-span-2">Cat / Class or Part #</div>
+          <div class="col-span-2">Req Qty *</div>
+          <div class="col-span-1 text-right">Action</div>
+        `;
+      }
+
+      function addLineItem(defaults = {}) {
+        lineCounter += 1;
+        const row = document.createElement('div');
+        row.className = 'line-item-row grid grid-cols-1 md:grid-cols-12 gap-2.5 items-start bg-zinc-50/80 border border-zinc-200 rounded-xl p-3';
+        row.dataset.lineId = lineCounter;
+
+        row.innerHTML = `
+          <div class="md:col-span-4 desc-col">
+            <label class="md:hidden block text-[11px] font-bold uppercase text-zinc-500 mb-1">Equipment / Stock Item <span class="text-red-600">*</span></label>
+            <input type="text" autocomplete="off" required placeholder="e.g., 400A Distro Box, 4/0 Camlock 50ft"
+              class="line-desc w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none" />
+            <p class="error-msg hidden text-[11px] text-red-600 font-medium mt-1">Enter equipment or stock item.</p>
+          </div>
+          <div class="md:col-span-3">
+            <label class="md:hidden block text-[11px] font-bold uppercase text-zinc-500 mb-1">Voltage / Specs</label>
+            <input type="text" autocomplete="off" placeholder="e.g., 480V 3-Phase"
+              class="line-specs w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none" />
+          </div>
+          <div class="md:col-span-2">
+            <label class="md:hidden block text-[11px] font-bold uppercase text-zinc-500 mb-1">Cat / Class or Part #</label>
+            <input type="text" autocomplete="off" placeholder="e.g., 640-2100"
+              class="line-code w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm font-medium text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none" />
+          </div>
+          <div class="md:col-span-2 qty-col">
+            <label class="md:hidden block text-[11px] font-bold uppercase text-zinc-500 mb-1">Req Qty <span class="text-red-600">*</span></label>
+            <input type="number" autocomplete="off" min="1" step="1" required placeholder="Qty"
+              class="line-qty w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm font-semibold text-zinc-900 placeholder-zinc-400 focus:border-herc-charcoal focus:ring-2 focus:ring-herc-gold/60 outline-none" />
+            <p class="error-msg hidden text-[11px] text-red-600 font-medium mt-1">Enter qty (1+).</p>
+          </div>
+          <div class="md:col-span-1 flex justify-end md:pt-1">
+            <button type="button" class="remove-line-btn px-2.5 py-1.5 rounded-lg text-xs font-bold text-red-600 hover:bg-red-50 border border-transparent hover:border-red-200 transition cursor-pointer" title="Remove item">
+              Remove
+            </button>
+          </div>
+        `;
+
+        row.querySelector('.line-desc').value = defaults.desc || '';
+        row.querySelector('.line-specs').value = defaults.specs || '';
+        row.querySelector('.line-code').value = defaults.code || '';
+        row.querySelector('.line-qty').value = defaults.qty || '';
+
+        const descInput = row.querySelector('.line-desc');
+        const qtyInput = row.querySelector('.line-qty');
+        descInput.addEventListener('input', () => setFieldError(descInput, false));
+        qtyInput.addEventListener('input', () => setFieldError(qtyInput, false));
+
+        const removeBtn = row.querySelector('.remove-line-btn');
+        removeBtn.addEventListener('click', () => {
+          if (lineItemsContainer.children.length > 1) {
+            row.remove();
+            updateRemoveButtons();
+          } else {
+            showToast('At least one equipment or stock item is required.');
+          }
+        });
+
+        lineItemsContainer.appendChild(row);
+        updateRemoveButtons();
+      }
+
+      function updateRemoveButtons() {
+        const rows = lineItemsContainer.querySelectorAll('.line-item-row');
+        rows.forEach((r) => {
+          const btn = r.querySelector('.remove-line-btn');
+          if (rows.length === 1) {
+            btn.classList.add('opacity-40', 'cursor-not-allowed');
+          } else {
+            btn.classList.remove('opacity-40', 'cursor-not-allowed');
+          }
+        });
+      }
+
+      // 5. Context-Aware Form State Sync
+      function syncRequestingBranchNoticeText() {
+        const br = branchNumber.value.trim();
+        requestingBranchNoticeNumber.textContent = br ? `(#${br})` : '(enter branch # in Step 2)';
+      }
+
+      function syncOrderStatusRules() {
+        const status = orderStatus.value;
+        const isStock = status === 'Stock Request (Branch Inventory)';
+        const isQuote = status === 'Quote (Not Yet Confirmed)';
+        const isReservation = status === 'Confirmed Reservation';
+        const isOpenRental = status === 'For Open Rental Agreement';
+
+        // Toggle Step 3 Customer/PO vs Step 4 Stock Justification
+        if (isStock) {
+          customerPoSection.classList.add('hidden');
+          stockJustificationSection.classList.remove('hidden');
+          equipmentStepLabel.textContent = 'Step 3';
+          startDateWrapper.classList.add('hidden');
+          equipmentSubtext.textContent = 'List each stock item and quantity needed for branch replenishment.';
+
+          // Lock destination to Requesting Branch for Stock Requests
+          selectDestination('Ship to Requesting Branch');
+          stockBranchLockTag.classList.remove('hidden');
+          destPills.forEach((pill) => {
+            if (pill.dataset.dest !== 'Ship to Requesting Branch') {
+              pill.disabled = true;
+              pill.classList.add('opacity-40', 'cursor-not-allowed');
+            }
+          });
+        } else {
+          customerPoSection.classList.remove('hidden');
+          stockJustificationSection.classList.add('hidden');
+          equipmentStepLabel.textContent = 'Step 4';
+          startDateWrapper.classList.remove('hidden');
+          equipmentSubtext.textContent = 'List each item, voltage/specs, and quantity needed.';
+          stockBranchLockTag.classList.add('hidden');
+          destPills.forEach((pill) => {
+            pill.disabled = false;
+            pill.classList.remove('opacity-40', 'cursor-not-allowed');
+          });
+        }
+
+        // Pending PO checkbox availability
+        if (isOpenRental) {
+          pendingPoCheckbox.checked = false;
+          pendingPoCheckbox.disabled = true;
+          pendingPoWrapper.classList.add('opacity-45', 'cursor-not-allowed');
+        } else {
+          pendingPoCheckbox.disabled = false;
+          pendingPoWrapper.classList.remove('opacity-45', 'cursor-not-allowed');
+        }
+
+        const isPendingPo = pendingPoCheckbox.checked && !isStock && !isOpenRental;
+        const isNoPoRequired = noPoRequiredCheckbox.checked && !isStock;
+
+        // Show Pending PO Accountability panel if Pending PO is checked on a Reservation
+        if (isPendingPo && isReservation) {
+          pendingPoDetailsPanel.classList.remove('hidden');
+        } else {
+          pendingPoDetailsPanel.classList.add('hidden');
+          setFieldError(pendingPoReason, false);
+          setFieldError(pendingPoApprover, false);
+          setFieldError(pendingPoDate, false);
+        }
+
+        // PO input state
+        if (isPendingPo) {
+          poNumber.disabled = true;
+          poNumber.value = '';
+          poNumber.placeholder = isReservation ? 'Pending PO — Complete Details Below' : 'Pending PO (Quote Only)';
+          poNumber.classList.add('bg-zinc-100', 'text-zinc-500');
+          poRequiredStar.classList.add('hidden');
+          setFieldError(poNumber, false);
+        } else if (isNoPoRequired) {
+          poNumber.disabled = true;
+          poNumber.value = '';
+          poNumber.placeholder = 'No PO Required (Blanket / Account Terms)';
+          poNumber.classList.add('bg-zinc-100', 'text-zinc-500');
+          poRequiredStar.classList.add('hidden');
+          setFieldError(poNumber, false);
+        } else {
+          poNumber.disabled = false;
+          poNumber.placeholder = isQuote ? 'Optional for Quote (or enter PO #)' : 'e.g., PO-4509821';
+          poNumber.classList.remove('bg-zinc-100', 'text-zinc-500');
+          if (isQuote) {
+            poRequiredStar.classList.add('hidden');
+            setFieldError(poNumber, false);
+          } else {
+            poRequiredStar.classList.remove('hidden');
+          }
+        }
+      }
+
+      function syncShippingDestination() {
+        const dest = shippingDestination.value;
+        requestingBranchNotice.classList.add('hidden');
+        branchDeliveryFields.classList.add('hidden');
+        siteDeliveryFields.classList.add('hidden');
+
+        if (dest === 'Ship to Requesting Branch') {
+          syncRequestingBranchNoticeText();
+          requestingBranchNotice.classList.remove('hidden');
+        } else if (dest === 'Ship to Branch Location') {
+          branchDeliveryFields.classList.remove('hidden');
+        } else if (dest === 'Deliver Directly to Job Site') {
+          siteDeliveryFields.classList.remove('hidden');
+        }
+      }
+
+      // 6. Validation
+      function validateForm() {
+        const errors = [];
+        let firstInvalidEl = null;
+
+        function markInvalid(el, message, focusTarget = null) {
+          setFieldError(el, true);
+          errors.push(message);
+          if (!firstInvalidEl) {
+            firstInvalidEl = focusTarget || el;
+          }
+        }
+
+        const status = orderStatus.value;
+        const isStock = status === 'Stock Request (Branch Inventory)';
+        const isQuote = status === 'Quote (Not Yet Confirmed)';
+        const isReservation = status === 'Confirmed Reservation';
+        const isPendingPo = pendingPoCheckbox.checked && !isStock && status !== 'For Open Rental Agreement';
+        const isNoPoRequired = noPoRequiredCheckbox.checked && !isStock;
+
+        // Step 1
+        if (!status) {
+          markInvalid(modeSelectorGroup, 'Select the Type of Request in Step 1.');
+        } else {
+          setFieldError(modeSelectorGroup, false);
+        }
+
+        // Step 2
+        if (!branchNumber.value.trim()) {
+          markInvalid(branchNumber, 'Enter your Requesting Branch Number.');
+        } else {
+          setFieldError(branchNumber, false);
+        }
+
+        if (!requestorName.value.trim()) {
+          markInvalid(requestorName, 'Enter Requestor Full Name.');
+        } else {
+          setFieldError(requestorName, false);
+        }
+
+        if (!requestorContact.value.trim()) {
+          markInvalid(requestorContact, "Enter Requestor's Phone / Email.");
+        } else {
+          setFieldError(requestorContact, false);
+        }
+
+        const selectedRecipients = getSelectedRecipients();
+        if (selectedRecipients.length === 0) {
+          markInvalid(recipientGroup, 'Select at least one Distribution Center.', recipientCheckboxes[0]);
+        } else {
+          setFieldError(recipientGroup, false);
+        }
+
+        // Step 3 (Customer/PO)
+        if (!isStock) {
+          if (!customerInfo.value.trim()) {
+            markInvalid(customerInfo, 'Enter Customer Name or Customer Number.');
+          } else {
+            setFieldError(customerInfo, false);
+          }
+
+          if (!rentalManRef.value.trim()) {
+            markInvalid(rentalManRef, 'Enter Reservation or Rental Agreement Number.');
+          } else {
+            setFieldError(rentalManRef, false);
+          }
+
+          if (!isQuote && !isPendingPo && !isNoPoRequired && !poNumber.value.trim()) {
+            markInvalid(poNumber, 'Enter Confirmed PO Number (or check Pending PO / No PO Required).');
+          } else {
+            setFieldError(poNumber, false);
+          }
+
+          if (isPendingPo && isReservation) {
+            if (!pendingPoReason.value) {
+              markInvalid(pendingPoReason, 'Select why the PO is pending.');
+            } else {
+              setFieldError(pendingPoReason, false);
+            }
+            if (!pendingPoApprover.value.trim()) {
+              markInvalid(pendingPoApprover, 'Enter approving sales rep or manager name.');
+            } else {
+              setFieldError(pendingPoApprover, false);
+            }
+            if (!pendingPoDate.value) {
+              markInvalid(pendingPoDate, 'Select the expected PO date.');
+            } else {
+              setFieldError(pendingPoDate, false);
+            }
+          }
+        }
+
+        // Equipment / Stock Lines (Required before Stock Justification)
+        const rows = Array.from(lineItemsContainer.querySelectorAll('.line-item-row'));
+        rows.forEach((row, idx) => {
+          const descInput = row.querySelector('.line-desc');
+          const qtyInput = row.querySelector('.line-qty');
+
+          if (!descInput.value.trim()) {
+            markInvalid(descInput, `Line #${idx + 1}: Enter Equipment / Stock Item.`);
+          } else {
+            setFieldError(descInput, false);
+          }
+
+          const qtyVal = parseInt(qtyInput.value, 10);
+          if (!qtyInput.value.trim() || isNaN(qtyVal) || qtyVal < 1) {
+            markInvalid(qtyInput, `Line #${idx + 1}: Enter a valid Required Quantity (1 or more).`);
+          } else {
+            setFieldError(qtyInput, false);
+          }
+        });
+
+        // Stock Justification & On-Hand Units (Placed AFTER Equipment & Stock Needed)
+        if (isStock) {
+          if (!branchOnHandUnits.value.trim()) {
+            markInvalid(branchOnHandUnits, 'Enter how many units or pieces are currently on-hand at your branch.');
+          } else {
+            setFieldError(branchOnHandUnits, false);
+          }
+
+          if (!stockNotes.value.trim()) {
+            markInvalid(stockNotes, 'Explain why stock is needed and enter verified yard counts.');
+          } else {
+            setFieldError(stockNotes, false);
+          }
+        } else {
+          setFieldError(branchOnHandUnits, false);
+          setFieldError(stockNotes, false);
+        }
+
+        // Step 5 (Destination & Schedule)
+        const dest = shippingDestination.value;
+        if (!dest) {
+          markInvalid(destinationPillGroup, 'Select where the equipment is being shipped.');
+        } else {
+          setFieldError(destinationPillGroup, false);
+        }
+
+        if (!targetDeliveryDate.value) {
+          markInvalid(targetDeliveryDate, 'Select Needed By / Delivery Date.');
+        } else {
+          setFieldError(targetDeliveryDate, false);
+        }
+
+        if (!isStock) {
+          if (!startDate.value) {
+            markInvalid(startDate, 'Select Job / Rental Start Date.');
+          } else {
+            setFieldError(startDate, false);
+          }
+        } else {
+          setFieldError(startDate, false);
+        }
+
+        if (dest === 'Ship to Branch Location') {
+          const code = receivingBranchCode.value.trim();
+          if (!/^\d{4}$/.test(code)) {
+            markInvalid(receivingBranchCode, 'Enter the 4-digit Receiving Branch Code.');
+          } else {
+            setFieldError(receivingBranchCode, false);
+          }
+        } else {
+          setFieldError(receivingBranchCode, false);
+        }
+
+        if (dest === 'Deliver Directly to Job Site') {
+          if (!deliveryAddress.value.trim()) {
+            markInvalid(deliveryAddress, 'Enter Job Site Delivery Street Address.');
+          } else {
+            setFieldError(deliveryAddress, false);
+          }
+
+          if (!deliveryContactName.value.trim()) {
+            markInvalid(deliveryContactName, 'Enter Site Point of Contact.');
+          } else {
+            setFieldError(deliveryContactName, false);
+          }
+
+          if (!deliveryContactPhone.value.trim()) {
+            markInvalid(deliveryContactPhone, 'Enter Site Contact Phone Number.');
+          } else {
+            setFieldError(deliveryContactPhone, false);
+          }
+
+          if (!deliveryHours.value.trim()) {
+            markInvalid(deliveryHours, 'Enter Delivery Hours / Gate Access Window.');
+          } else {
+            setFieldError(deliveryHours, false);
+          }
+        } else {
+          setFieldError(deliveryAddress, false);
+          setFieldError(deliveryContactName, false);
+          setFieldError(deliveryContactPhone, false);
+          setFieldError(deliveryHours, false);
+        }
+
+        if (errors.length > 0) {
+          validationList.innerHTML = errors.map((e) => `<li>${e}</li>`).join('');
+          validationAlert.classList.remove('hidden');
+          if (firstInvalidEl) {
+            firstInvalidEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            setTimeout(() => {
+              if (typeof firstInvalidEl.focus === 'function') {
+                firstInvalidEl.focus({ preventScroll: true });
+              }
+            }, 300);
+          }
+          return false;
+        }
+
+        validationAlert.classList.add('hidden');
+        return true;
+      }
+
+      // 7. Build Formatted Email (Grid Layout for Fast Scanning & RentalMan Entry)
+      function formatDateReadable(isoDate) {
+        if (!isoDate) return 'N/A';
+        const [y, m, d] = isoDate.split('-');
+        return `${m}/${d}/${y}`;
+      }
+
+      function padRight(str, len) {
+        const s = String(str || '');
+        return s.length >= len ? s.slice(0, len - 1) + ' ' : s + ' '.repeat(len - s.length);
+      }
+
+      function buildEmailPayload() {
+        const selectedRecipients = getSelectedRecipients();
+        const recipientEmails = selectedRecipients.map((cb) => cb.value);
+        const recipientLabels = selectedRecipients.map((cb) => cb.dataset.label);
+
+        const status = orderStatus.value;
+        const isStock = status === 'Stock Request (Branch Inventory)';
+        const isQuote = status === 'Quote (Not Yet Confirmed)';
+        const isReservation = status === 'Confirmed Reservation';
+        const isPendingPo = pendingPoCheckbox.checked && !isStock && status !== 'For Open Rental Agreement';
+        const isNoPoRequired = noPoRequiredCheckbox.checked && !isStock;
+
+        const branch = branchNumber.value.trim();
+        const reqName = requestorName.value.trim();
+        const reqContact = requestorContact.value.trim();
+        const cust = customerInfo.value.trim();
+        const rmRef = rentalManRef.value.trim();
+
+        let poDisplay = poNumber.value.trim();
+        if (isStock) {
+          poDisplay = 'N/A (Branch Stock Request)';
+        } else if (isPendingPo) {
+          poDisplay = isReservation
+            ? `PENDING PO — ${pendingPoReason.value} | Approver: ${pendingPoApprover.value.trim()} | Expected: ${formatDateReadable(pendingPoDate.value)}`
+            : 'PENDING PO (Quote Only)';
+        } else if (isNoPoRequired) {
+          poDisplay = 'No PO Required (Blanket / Account Terms)';
+        } else if (!poDisplay && isQuote) {
+          poDisplay = 'Not Yet Provided (Quote)';
+        }
+
+        const dest = shippingDestination.value;
+        const targetDate = formatDateReadable(targetDeliveryDate.value);
+        const jobStart = isStock ? 'N/A (Branch Stock)' : formatDateReadable(startDate.value);
+
+        const rows = Array.from(lineItemsContainer.querySelectorAll('.line-item-row'));
+        const itemsData = rows.map((row, idx) => ({
+          num: idx + 1,
+          desc: row.querySelector('.line-desc').value.trim(),
+          specs: row.querySelector('.line-specs').value.trim() || 'Standard',
+          code: row.querySelector('.line-code').value.trim() || 'N/A',
+          qty: row.querySelector('.line-qty').value.trim()
+        }));
+
+        const shortTag = isStock
+          ? 'STOCK REQUEST'
+          : isQuote
+            ? 'QUOTE'
+            : isReservation
+              ? 'RESERVATION'
+              : 'OPEN RENTAL';
+
+        const pendingTag = isPendingPo && isReservation ? '[PENDING PO] ' : '';
+        const subjectRef = isStock ? `Branch #${branch}` : `${cust} | ${rmRef}`;
+        const subject = `${pendingTag}ProSolutions ${shortTag} | Branch #${branch} | ${subjectRef} | Needed By ${targetDate}`;
+
+        // Plain-Text Grid Table (for mailto: & clipboard plain text)
+        const textSummaryRows = [
+          ['Request Type', status],
+          ['Dispatch To', recipientLabels.join(' | ')],
+          ['Requesting Branch', `#${branch}`],
+          ['Requestor', `${reqName} (${reqContact})`],
+          ...(!isStock ? [
+            ['Customer', cust],
+            ['Reservation / RA #', rmRef],
+            ['PO Status / #', poDisplay]
+          ] : [
+            ['Branch On-Hand', `${branchOnHandUnits.value.trim()} (*Verify on RentalMan)`]
+          ]),
+          ['Needed By Date', targetDate],
+          ...(!isStock ? [['Job / Rental Start', jobStart]] : [])
+        ];
+
+        const summaryLines = textSummaryRows.map(([k, v]) => `• ${k}: ${v}`);
+
+        const eqLines = itemsData.map((it) => [
+          `[Item ${it.num}]  ${it.desc}  —  QTY: ${it.qty}`,
+          `          Specs: ${it.specs}   |   Cat/Class or Part #: ${it.code}`
+        ].join('\n'));
+
+        let destRows = [['Destination', dest]];
+        if (dest === 'Ship to Requesting Branch') {
+          destRows = [['Destination', `Ship to Requesting Branch (#${branch})`]];
+        } else if (dest === 'Ship to Branch Location') {
+          destRows = [['Destination', `Ship to Branch #${receivingBranchCode.value.trim()}`]];
+        } else if (dest === 'Deliver Directly to Job Site') {
+          destRows = [
+            ['Destination', 'Deliver Directly to Job Site'],
+            ['Job Site Address', deliveryAddress.value.trim()],
+            ['Site Contact', `${deliveryContactName.value.trim()} (${deliveryContactPhone.value.trim()})`],
+            ['Delivery Hours', deliveryHours.value.trim()]
+          ];
+        }
+        if (shippingNotes.value.trim()) destRows.push(['Freight Notes', shippingNotes.value.trim()]);
+        if (additionalNotes.value.trim()) destRows.push(['Dispatch Notes', additionalNotes.value.trim()]);
+
+        const destLines = destRows.map(([k, v]) => `• ${k}: ${v}`);
+
+        const plainLines = [
+          'PROSOLUTIONS EQUIPMENT & STOCK REQUEST',
+          '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+          'REQUEST DETAILS',
+          ...summaryLines,
+          '',
+          'EQUIPMENT & STOCK NEEDED',
+          '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+          ...eqLines,
+          ...(isStock ? [
+            '',
+            'BRANCH ON-HAND & STOCK JUSTIFICATION',
+            '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+            `• On-Hand at Branch: ${branchOnHandUnits.value.trim()} (*Verify on RentalMan)`,
+            `• Why Stock Is Needed: ${stockNotes.value.trim()}`
+          ] : []),
+          '',
+          'SHIPPING & DELIVERY DETAILS',
+          '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+          ...destLines,
+          '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━'
+        ];
+
+        const body = plainLines.join('\n');
+
+        // Rich HTML Table (for Preview & Rich Clipboard Paste)
+        const htmlSummaryRows = textSummaryRows.map(([k, v]) => `
+          <tr>
+            <td style="padding:6px 10px;border:1px solid #e4e4e7;background:#fafafa;font-weight:700;width:190px;color:#27272a;">${escapeHtml(k)}</td>
+            <td style="padding:6px 10px;border:1px solid #e4e4e7;color:#18181b;">${escapeHtml(v)}</td>
+          </tr>
+        `).join('');
+
+        const htmlEqRows = itemsData.map((it) => `
+          <tr>
+            <td style="padding:7px 10px;border:1px solid #e4e4e7;text-align:center;font-weight:700;">${it.num}</td>
+            <td style="padding:7px 10px;border:1px solid #e4e4e7;font-weight:600;">${escapeHtml(it.desc)}</td>
+            <td style="padding:7px 10px;border:1px solid #e4e4e7;">${escapeHtml(it.specs)}</td>
+            <td style="padding:7px 10px;border:1px solid #e4e4e7;font-family:monospace;">${escapeHtml(it.code)}</td>
+            <td style="padding:7px 10px;border:1px solid #e4e4e7;text-align:center;font-weight:800;background:#fffbeb;">${escapeHtml(it.qty)}</td>
+          </tr>
+        `).join('');
+
+        const htmlDestRows = destRows.map(([k, v]) => `
+          <tr>
+            <td style="padding:6px 10px;border:1px solid #e4e4e7;background:#fafafa;font-weight:700;width:190px;color:#27272a;">${escapeHtml(k)}</td>
+            <td style="padding:6px 10px;border:1px solid #e4e4e7;color:#18181b;">${escapeHtml(v)}</td>
+          </tr>
+        `).join('');
+
+        const htmlBody = `
+          <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#18181b;line-height:1.45;">
+            <div style="background:#1a1a1a;color:#ffcc00;padding:10px 14px;font-weight:800;font-size:14px;letter-spacing:0.5px;border-bottom:3px solid #ffcc00;">
+              PROSOLUTIONS EQUIPMENT &amp; STOCK REQUEST
+            </div>
+            <table style="width:100%;border-collapse:collapse;margin-top:8px;">
+              <tbody>${htmlSummaryRows}</tbody>
+            </table>
+
+            <div style="margin-top:14px;font-weight:800;font-size:12px;text-transform:uppercase;color:#1a1a1a;letter-spacing:0.5px;">
+              Equipment &amp; Stock Needed
+            </div>
+            <table style="width:100%;border-collapse:collapse;margin-top:4px;">
+              <thead>
+                <tr style="background:#27272a;color:#ffffff;font-size:11px;text-transform:uppercase;">
+                  <th style="padding:7px 10px;border:1px solid #27272a;width:44px;">#</th>
+                  <th style="padding:7px 10px;border:1px solid #27272a;text-align:left;">Equipment / Stock Item</th>
+                  <th style="padding:7px 10px;border:1px solid #27272a;text-align:left;">Voltage / Specs</th>
+                  <th style="padding:7px 10px;border:1px solid #27272a;text-align:left;">Cat / Class or Part #</th>
+                  <th style="padding:7px 10px;border:1px solid #27272a;width:85px;">Req Qty</th>
+                </tr>
+              </thead>
+              <tbody>${htmlEqRows}</tbody>
+            </table>
+
+            ${isStock ? `
+              <div style="margin-top:14px;font-weight:800;font-size:12px;text-transform:uppercase;color:#92400e;letter-spacing:0.5px;">
+                Branch On-Hand &amp; Stock Justification
+              </div>
+              <table style="width:100%;border-collapse:collapse;margin-top:4px;">
+                <tbody>
+                  <tr>
+                    <td style="padding:6px 10px;border:1px solid #fcd34d;background:#fffbeb;font-weight:700;width:190px;">On-Hand at Branch</td>
+                    <td style="padding:6px 10px;border:1px solid #fcd34d;background:#fffbeb;font-weight:600;">${escapeHtml(branchOnHandUnits.value.trim())} <em>(*Verify on RentalMan)</em></td>
+                  </tr>
+                  <tr>
+                    <td style="padding:6px 10px;border:1px solid #fcd34d;background:#fffbeb;font-weight:700;">Why Stock Is Needed</td>
+                    <td style="padding:6px 10px;border:1px solid #fcd34d;background:#fffbeb;">${escapeHtml(stockNotes.value.trim())}</td>
+                  </tr>
+                </tbody>
+              </table>
+            ` : ''}
+
+            <div style="margin-top:14px;font-weight:800;font-size:12px;text-transform:uppercase;color:#1a1a1a;letter-spacing:0.5px;">
+              Shipping &amp; Delivery Details
+            </div>
+            <table style="width:100%;border-collapse:collapse;margin-top:4px;">
+              <tbody>${htmlDestRows}</tbody>
+            </table>
+          </div>
+        `;
+
+        return { recipientEmails, recipientLabels, subject, body, htmlBody };
+      }
+
+      // 8. Clipboard Helper
+      function copyTextToClipboard(text, successLabel, htmlContent = null) {
+        if (htmlContent && navigator.clipboard && window.ClipboardItem) {
+          const blobHtml = new Blob([htmlContent], { type: 'text/html' });
+          const blobText = new Blob([text], { type: 'text/plain' });
+          navigator.clipboard.write([
+            new ClipboardItem({ 'text/html': blobHtml, 'text/plain': blobText })
+          ]).then(() => {
+            if (successLabel) showToast(successLabel);
+          }).catch(() => {
+            fallbackCopyText(text, successLabel);
+          });
+          return;
+        }
+        fallbackCopyText(text, successLabel);
+      }
+
+      function fallbackCopyText(text, successLabel) {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          if (successLabel) showToast(successLabel);
+        } catch (err) {
+          if (successLabel) showToast('Press Ctrl+C / Cmd+C to copy.');
+        }
+        document.body.removeChild(temp);
+      }
+
+      let latestHtmlEmailBody = '';
+
+      // 9. Event Listeners
+      recipientCheckboxes.forEach((cb) => {
+        cb.addEventListener('change', () => {
+          syncRecipientDisplay();
+          if (getSelectedRecipients().length > 0) setFieldError(recipientGroup, false);
+        });
+      });
+
+      pendingPoCheckbox.addEventListener('change', () => {
+        if (pendingPoCheckbox.checked) {
+          noPoRequiredCheckbox.checked = false;
+          if (!orderStatus.value) {
+            selectRequestMode('Confirmed Reservation');
+            return;
+          }
+        }
+        syncOrderStatusRules();
+      });
+
+      noPoRequiredCheckbox.addEventListener('change', () => {
+        if (noPoRequiredCheckbox.checked) pendingPoCheckbox.checked = false;
+        syncOrderStatusRules();
+      });
+
+      addLineBtn.addEventListener('click', () => addLineItem());
+
+      branchNumber.addEventListener('input', () => {
+        setFieldError(branchNumber, false);
+        syncRequestingBranchNoticeText();
+      });
+      requestorName.addEventListener('input', () => setFieldError(requestorName, false));
+      requestorContact.addEventListener('input', () => setFieldError(requestorContact, false));
+      customerInfo.addEventListener('input', () => setFieldError(customerInfo, false));
+      rentalManRef.addEventListener('input', () => setFieldError(rentalManRef, false));
+      poNumber.addEventListener('input', () => setFieldError(poNumber, false));
+      pendingPoReason.addEventListener('change', () => setFieldError(pendingPoReason, false));
+      pendingPoApprover.addEventListener('input', () => setFieldError(pendingPoApprover, false));
+      pendingPoDate.addEventListener('change', () => setFieldError(pendingPoDate, false));
+      branchOnHandUnits.addEventListener('input', () => setFieldError(branchOnHandUnits, false));
+      stockNotes.addEventListener('input', () => setFieldError(stockNotes, false));
+      targetDeliveryDate.addEventListener('change', () => setFieldError(targetDeliveryDate, false));
+      startDate.addEventListener('change', () => setFieldError(startDate, false));
+      receivingBranchCode.addEventListener('input', () => setFieldError(receivingBranchCode, false));
+      deliveryAddress.addEventListener('input', () => setFieldError(deliveryAddress, false));
+      deliveryContactName.addEventListener('input', () => setFieldError(deliveryContactName, false));
+      deliveryContactPhone.addEventListener('input', () => setFieldError(deliveryContactPhone, false));
+      deliveryHours.addEventListener('input', () => setFieldError(deliveryHours, false));
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateForm()) return;
+
+        const { recipientEmails, recipientLabels, subject, body, htmlBody } = buildEmailPayload();
+        latestPlainEmailBody = body;
+        latestHtmlEmailBody = htmlBody;
+
+        selectedRecipientText.textContent = `${recipientLabels.join(', ')} (${recipientEmails.join('; ')})`;
+        previewTo.textContent = recipientEmails.join('; ');
+        previewSubject.textContent = subject;
+        previewBodyRich.innerHTML = htmlBody;
+
+        const toParam = recipientEmails.join(';');
+        const mailtoUrl = `mailto:${encodeURIComponent(toParam)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const outlookWebUrl = `https://outlook.office.com/mail/deeplink/compose?to=${encodeURIComponent(toParam)}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+        openOutlookDesktopBtn.href = mailtoUrl;
+        openOutlookWebBtn.href = outlookWebUrl;
+
+        copyTextToClipboard(body, 'Formatted table copied & opening Outlook...', htmlBody);
+        outputPanel.classList.remove('hidden');
+
+        window.location.href = mailtoUrl;
+      });
+
+      copySubjectBtn.addEventListener('click', () => {
+        copyTextToClipboard(previewSubject.textContent, 'Email title copied to clipboard!');
+      });
+
+      copyBodyBtn.addEventListener('click', () => {
+        copyTextToClipboard(latestPlainEmailBody || previewBodyRich.innerText, 'Formatted table copied — paste right into Outlook!', latestHtmlEmailBody);
+      });
+
+      resetBtn.addEventListener('click', () => {
+        form.reset();
+        orderStatus.value = '';
+        shippingDestination.value = '';
+        modeCards.forEach((c) => {
+          c.classList.remove('border-herc-charcoal', 'bg-amber-50', 'shadow-sm');
+          c.classList.add('border-zinc-200', 'bg-zinc-50/60');
+        });
+        destPills.forEach((p) => {
+          p.disabled = false;
+          p.classList.remove('border-herc-charcoal', 'bg-amber-50', 'shadow-sm', 'opacity-40', 'cursor-not-allowed');
+          p.classList.add('border-zinc-200', 'bg-zinc-50/60');
+        });
+        pendingPoCheckbox.checked = false;
+        noPoRequiredCheckbox.checked = false;
+        lineItemsContainer.innerHTML = '';
+        lineCounter = 0;
+        addLineItem();
+        validationAlert.classList.add('hidden');
+        outputPanel.classList.add('hidden');
+        document.querySelectorAll('.error-msg').forEach((m) => m.classList.add('hidden'));
+        document.querySelectorAll('input, select, textarea').forEach((el) => {
+          el.classList.remove('border-2', 'border-red-600');
+          el.classList.add('border-zinc-300');
+        });
+        setFieldError(recipientGroup, false);
+        setFieldError(modeSelectorGroup, false);
+        setFieldError(destinationPillGroup, false);
+        syncRecipientDisplay();
+        syncOrderStatusRules();
+        syncShippingDestination();
+        showToast('Form cleared.');
+      });
+
+      // Initialize
+      renderLineHeader();
+      addLineItem();
+      syncRecipientDisplay();
+      syncOrderStatusRules();
+      syncShippingDestination();
+    })();
+  </script>
+</body>
+</html>
